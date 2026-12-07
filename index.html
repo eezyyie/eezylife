@@ -1,0 +1,152 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EEZYLIFE | A Little Space of Mine</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Top Bar / Navigation -->
+    <header class="top-nav">
+      <div class="brand-badge">
+        <span class="brand-dot"></span>
+        <span class="brand-name">EEZYLIFE</span>
+      </div>
+    <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="biodata.html">Biodata</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="friends.html">Friends</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero-card">
+        <div class="hero-text">
+          <p class="mini-tag">★ PERSONAL RESUME ★</p>
+          <h1>A Little Space of Mine</h1>
+          <p class="hero-desc">
+            Welcome to <strong>EEZYLIFE</strong> — a cozy corner where I keep my
+            <em>everyday moments, creative hobbies, little adventures and personal
+            growth in one tidy place.</em>
+          </p>
+          <p class="sub-note">
+            Daily mood: <strong>Calm & happy</strong><sup>★</sup>
+          </p>
+
+          <!-- Live JS Greeting & Clock Box -->
+          <div class="widget-strip" id="live-widget">
+            <span id="greeting-text">Hello, friend!</span>
+            <span class="divider">|</span>
+            <span id="live-clock">Loading clock...</span>
+            <button type="button" id="mood-btn" class="pill-btn">Tap for Cozy Note</button>
+          </div>
+          <p id="cozy-note" class="cozy-note" hidden>
+            Take it one small step at a time even slow progress is still moving forward.
+          </p>
+
+          <div class="hero-actions">
+            <a href="biodata.html" class="btn-primary">Explore Biodata</a>
+            <a href="gallery.html" class="btn-secondary">Visit Gallery</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="tin-frame">
+            <div class="tin-top-hole"></div>
+            <img
+              src="images/profile-sample.jpg"
+              onerror="this.style.display='none'; document.getElementById('img-fallback').style.display='flex';"
+            />
+            <div id="img-fallback" class="img-placeholder" style="display:none;">
+              <small>Save image as <code>images/profile-sample.jpg</code></small>
+            </div>
+            <div class="letter-tiles" aria-hidden="true">
+              <span>E</span><span>E</span><span>Z</span><span>Y</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="mini-grid" aria-label="Quick Sections">
+        <article class="mini-card">
+          <span class="card-badge">01 • ABOUT</span>
+          <h2>Biodata</h2>
+          <p>Get to know who I am, my personality traits, favorite things, and core skills.</p>
+          <a href="biodata.html" class="card-link">Open Biodata →</a>
+        </article>
+
+        <article class="mini-card">
+          <span class="card-badge">02 • JOURNEY</span>
+          <h2>Experience</h2>
+          <p>Highlights from my administrative & records management internship and activities.</p>
+          <a href="experience.html" class="card-link">Open Experience →</a>
+        </article>
+
+        <article class="mini-card">
+          <span class="card-badge">03 • STUDIES</span>
+          <h2>Education</h2>
+          <p>My academic background, coursework milestones, and learning goals.</p>
+          <a href="education.html" class="card-link">Open Education →</a>
+        </article>
+
+       <article class="mini-card">
+          <span class="card-badge">04 • CIRCLE</span>
+          <h2>Friends</h2>
+          <p>The people who bring laughs, late talks, and good memories into my days.</p>
+          <a href="friends.html" class="card-link">Open Friends →</a>
+        </article>
+
+        <article class="mini-card highlight-card">
+          <span class="card-badge">05 • BUCKET LIST</span>
+          <h2>Places & Possibilities</h2>
+          <p>
+            A little wishlist of places I want to visit, things I want to try, and experiences
+            I want to collect.
+          </p>
+          <pre class="mini-code">next_destination = "somewhere new";</pre>
+          <a href="biodata.html#goals-wishlist" class="card-link">See Wishlist →</a>
+        </article>
+
+        <article class="mini-card">
+          <span class="card-badge">06 • VISUALS</span>
+          <h2>Gallery</h2>
+          <p>
+            A collection of snapshots, little adventures, favourite moments, and memories worth
+            keeping.
+          </p>
+          <a href="gallery.html" class="card-link">Open Gallery →</a>
+        </article>
+      </section>
+    </main>
+
+    <!-- Required Ownership / Responsibility Statement & Dates -->
+    <footer class="site-footer">
+      <p class="ownership-statement">
+        <strong>Statement of Responsibility & Ownership:</strong> This personal website
+        (<strong>EEZYLIFE</strong>) is authored and maintained by <strong>Zee Syahierah</strong>
+        for the <strong>IMD318</strong> individual project. All original content, layout structure,
+        and personal information belong to the author unless otherwise credited.
+      </p>
+      <p class="meta-dates">
+        Created: December 1, 2026 • Last Updated: December 2, 2026 •
+        <a href="index.html">Back to Top</a>
+      </p>
+<!-- Floating Side Back-to-Top Icon -->
+    <a href="#" class="floating-top-btn" aria-label="Back to top" title="Back to top">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+        <path
+          fill="currentColor"
+          d="M12 4l-7.5 7.5 1.4 1.4L11 7.8V20h2V7.8l5.1 5.1 1.4-1.4L12 4z"
+        />
+      </svg>
+    </a>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

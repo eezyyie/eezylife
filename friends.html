@@ -1,0 +1,230 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EEZYLIFE | Friends — Zee Syahierah</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="top-nav">
+      <div class="brand-badge">
+        <span class="brand-dot"></span>
+        <span class="brand-name">EEZYLIFE</span>
+      </div>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Biodata</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="friends.html" class="active">Friends</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="friends-audio-bar" aria-label="Page Audio Player">
+        <div class="audio-meta">
+          <span class="audio-tag">AUDIO<sup>★</sup><sub>TRACK</sub></span>
+          <p class="audio-title">Soundtrack</p>
+        </div>
+        <audio controls preload="metadata" class="clean-audio-player">
+          <source src="audio/friends.mp3" type="audio/mpeg" />
+        </audio>
+      </section>
+      <section class="friends-hero-card">
+        <div class="friends-hero-copy">
+          <p class="mini-tag">★ MY PEOPLE & RANDOM DAYS ★</p>
+          <h1>Friends<sup>♥</sup><sub>EEZYLIFE</sub></h1>
+          <p class="friends-intro">
+            <abbr title="Genting Highlands">GH</abbr> trips,
+            <abbr title="Campus Hangouts">CH</abbr> breaks, and random photos with my circle.
+          </p>
+
+          <pre class="mini-memo">no big plan needed
+just good laughs & easy company</pre>
+
+          <div class="anchor-bar" aria-label="Jump to section in Friends">
+            <span>Jump:</span>
+            <a href="#genting-trip">Genting</a>
+            <a href="#campus-friends">Campus</a>
+            <a href="#random-photos">Random</a>
+            <a href="#friends-videos">Videos</a>
+          </div>
+        </div>
+
+        <div class="friends-hero-polaroid">
+          <div class="tape-strip" aria-hidden="true"></div>
+          <div class="tin-frame">
+            <div class="tin-top-hole"></div>
+            <img
+              src="images/zee-friends.jpg"
+              alt="Zee Syahierah with friends"
+              onerror="this.style.display='none'; document.getElementById('friends-img-fallback').style.display='flex';"
+            />
+            <div id="friends-img-fallback" class="img-placeholder" style="display:none;">
+            </div>
+            <div class="letter-tiles" aria-hidden="true">
+              <span>P</span><span>A</span><span>L</span><span>S</span>
+            </div>
+          </div>
+          <p class="polaroid-tag">my circle<sup>★</sup><sub>always</sub></p>
+        </div>
+      </section>
+      <section class="friends-section-card" id="genting-trip" aria-labelledby="genting-title">
+        <div class="exp-split">
+          <div class="exp-text-col">
+            <span class="card-badge">01 • <abbr title="Genting Highlands">GH</abbr> TRIP</span>
+            <h2 id="genting-title">Genting Highlands</h2>
+            <p class="exp-period">Cool air & group snaps • 4 photos</p>
+            <p>Up in <abbr title="Genting Highlands">GH</abbr> with friends—chilly breeze and easy laughs.</p>
+          </div>
+
+          <div class="photo-slider-box tilted-album" data-slider="genting">
+            <div class="slider-stage" title="Click photo to slide">
+              <img
+                src="images/genting-1.jpg"
+                alt="Genting Highlands trip with friends photo 1"
+                class="slider-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="img-placeholder slider-fallback" style="display:none;">
+              </div>
+              <span class="slider-counter">1 / 4</span>
+            </div>
+            <p class="slider-caption">Genting Highlands — Photo (1/4)</p>
+            <div class="slider-controls">
+              <button type="button" class="slider-btn prev-btn" aria-label="Previous Genting photo">← Prev</button>
+              <div class="slider-dots" role="tablist" aria-label="Genting Highlands slides">
+                <button type="button" class="slider-dot active" data-index="0" aria-label="Photo 1"></button>
+                <button type="button" class="slider-dot" data-index="1" aria-label="Photo 2"></button>
+                <button type="button" class="slider-dot" data-index="2" aria-label="Photo 3"></button>
+                <button type="button" class="slider-dot" data-index="3" aria-label="Photo 4"></button>
+              </div>
+              <button type="button" class="slider-btn next-btn" aria-label="Next Genting photo">Next →</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="friends-section-card" id="campus-friends" aria-labelledby="campus-title">
+        <div class="exp-split">
+          <div class="exp-text-col">
+            <span class="card-badge">02 • <abbr title="Campus Hangouts">CH</abbr></span>
+            <h2 id="campus-title">Campus Friends</h2>
+            <p class="exp-period">Between classes & food breaks • 4 photos</p>
+            <p>Class breaks, food runs, and surviving busy days together.</p>
+          </div>
+
+          <div class="photo-slider-box tilted-album-alt" data-slider="campusFriends">
+            <div class="slider-stage" title="Click photo to slide">
+              <img
+                src="images/campus-friends-1.jpg"
+                alt="Campus friends moment photo 1"
+                class="slider-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="img-placeholder slider-fallback" style="display:none;">
+              </div>
+              <span class="slider-counter">1 / 4</span>
+            </div>
+            <p class="slider-caption">Campus Friends — Photo (1/4)</p>
+            <div class="slider-controls">
+              <button type="button" class="slider-btn prev-btn" aria-label="Previous campus friends photo">← Prev</button>
+              <div class="slider-dots" role="tablist" aria-label="Campus friends slides">
+                <button type="button" class="slider-dot active" data-index="0" aria-label="Photo 1"></button>
+                <button type="button" class="slider-dot" data-index="1" aria-label="Photo 2"></button>
+                <button type="button" class="slider-dot" data-index="2" aria-label="Photo 3"></button>
+                <button type="button" class="slider-dot" data-index="3" aria-label="Photo 4"></button>
+              </div>
+              <button type="button" class="slider-btn next-btn" aria-label="Next campus friends photo">Next →</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="friends-section-card" id="random-photos" aria-labelledby="random-title">
+        <div class="exp-split">
+          <div class="exp-text-col">
+            <span class="card-badge">03 • RANDOM</span>
+            <h2 id="random-title">Random Photos</h2>
+            <p class="exp-period">Unposed & spontaneous • 4 photos</p>
+            <p>Silly angles, random clicks, and zero-script moments.</p>
+          </div>
+
+          <div class="photo-slider-box tilted-album" data-slider="randomPhotos">
+            <div class="slider-stage" title="Click photo to slide">
+              <img
+                src="images/random-friends-1.jpg"
+                alt="Random photo with friends 1"
+                class="slider-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="img-placeholder slider-fallback" style="display:none;">
+              </div>
+              <span class="slider-counter">1 / 4</span>
+            </div>
+            <p class="slider-caption">Random Photos — Photo (1/4)</p>
+            <div class="slider-controls">
+              <button type="button" class="slider-btn prev-btn" aria-label="Previous random photo">← Prev</button>
+              <div class="slider-dots" role="tablist" aria-label="Random photos slides">
+                <button type="button" class="slider-dot active" data-index="0" aria-label="Photo 1"></button>
+                <button type="button" class="slider-dot" data-index="1" aria-label="Photo 2"></button>
+                <button type="button" class="slider-dot" data-index="2" aria-label="Photo 3"></button>
+                <button type="button" class="slider-dot" data-index="3" aria-label="Photo 4"></button>
+              </div>
+              <button type="button" class="slider-btn next-btn" aria-label="Next random photo">Next →</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="friends-section-card" id="friends-videos" aria-labelledby="videos-title">
+        <span class="card-badge">04 • CLIPS</span>
+        <h2 id="videos-title">Video Clips</h2>
+        <p class="exp-lead-sm">Two short clips with friends—save files in <code>videos/</code>.</p>
+
+        <div class="friends-video-grid">
+          <figure class="friend-video-card">
+            <video controls preload="metadata" class="friend-video-el">
+              <source src="videos/friends-clip-1.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <figcaption>Clip 01 • Outing & Hangout</figcaption>
+          </figure>
+
+          <figure class="friend-video-card">
+            <video controls preload="metadata" class="friend-video-el">
+              <source src="videos/friends-clip-2.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <figcaption>Clip 02 • Random Moments</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <a href="#" class="floating-top-btn" aria-label="Back to top" title="Back to top">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+        <path
+          fill="currentColor"
+          d="M12 4l-7.5 7.5 1.4 1.4L11 7.8V20h2V7.8l5.1 5.1 1.4-1.4L12 4z"
+        />
+      </svg>
+    </a>
+    <footer class="site-footer">
+      <p class="ownership-statement">
+        <strong>Statement of Responsibility & Ownership:</strong> This personal website
+        (<strong>EEZYLIFE</strong>) is authored and maintained by <strong>Zee Syahierah</strong>
+        for the <strong>IMD318</strong> individual project. All personal details, creative works,
+        and original content belong to the author.
+      </p>
+      <p class="meta-dates">
+        Created: December 1, 2026 • Last Updated: December 4, 2026 •
+        <a href="friends.html">Back to Top</a>
+      </p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+  <script src="js/friends-slider.js"></script>
+</body>
+</html>
